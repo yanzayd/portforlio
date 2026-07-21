@@ -1,0 +1,17 @@
+# dependencies
+node_modules
+sanity/node_modules
+
+# Next.js
+.next
+
+# Sanity
+sanity/dist
+sanity/.sanity
+
+# environment
+.env
+.env.local
+
+# macOS
+.DS_Store
