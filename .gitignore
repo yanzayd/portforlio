@@ -1,24 +1,32 @@
-# Dependencies
+# dependencies
 node_modules/
-sanity/node_modules/
 
 # Next.js
 .next/
 out/
 
-# Sanity
-sanity/dist/
-sanity/.sanity/
-
-# Environment variables
+# Environment
 .env
 .env.local
 .env.production
 .env.development
 
-# Logs
-*.log
-
 # macOS
-.DS_Store.DS_Store
 .DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build
+dist/
+coverage/
+
+# Sanity
+sanity/dist/
+
+# Lock files (choisis UN seul gestionnaire)
+package-lock.json
+sanity/package-lock.json
