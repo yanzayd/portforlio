@@ -1,17 +1,23 @@
-# dependencies
-node_modules
-sanity/node_modules
+# Dependencies
+node_modules/
+sanity/node_modules/
 
 # Next.js
-.next
+.next/
+out/
 
 # Sanity
-sanity/dist
-sanity/.sanity
+sanity/dist/
+sanity/.sanity/
 
-# environment
+# Environment variables
 .env
 .env.local
+.env.production
+.env.development
+
+# Logs
+*.log
 
 # macOS
 .DS_Store
