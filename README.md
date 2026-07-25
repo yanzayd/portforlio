@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🚀 Nelson Bdll — Web Developer Portfolio
 
-## Getting Started
 
-First, run the development server:
+<p align="center">
+  <img src="./docs/preview.png" width="900" alt="Portfolio Preview"/>
+</p>
 
-```bash
-npm run dev
-# or
-yarn dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+<h3 align="center">
+Modern Full Stack Developer Portfolio built with Next.js, TypeScript, Tailwind CSS and Sanity CMS.
+</h3>
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+<p align="center">
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+A personal portfolio showcasing my projects, skills, experience and technologies.
 
-## Learn More
+</p>
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## 👨‍💻 About Me
 
-## Deploy on Vercel
+Hi, I'm **Nelson Bdll**.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+I'm a **Web Developer** passionate about building modern, scalable and beautiful web applications.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
-# portfolio-2-0
-# portforlio
+I specialize in:
+
+- Frontend development
+- Full Stack applications
+- Modern React ecosystems
+- UI/UX implementation
+- CMS-driven websites
+
+
+GitHub:
+https://github.com/yanzayd
+
+
+---
+
+## 🛠 Tech Stack
+
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=next,react,typescript,tailwind,sanity,nodejs,git,github,vercel" />
+
+</p>
+
+
+
+### Frontend
+
+- Next.js
+- React.js
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+
+
+### Backend / CMS
+
+- Sanity CMS
+- Next.js API Routes
+
+
+### Tools
+
+- Git
+- GitHub
+- Vercel
+- VS Code
+
+
+---

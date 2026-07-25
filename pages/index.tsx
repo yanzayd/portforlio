@@ -16,6 +16,8 @@ import { fetchPageInfo } from '../utils/fetchPageInfo'
 import { fetchProject } from '../utils/fetchProjects'
 import { fetchSkills } from '../utils/fetchSkills'
 import { fetchSocial } from '../utils/fetchSocials'
+import { groq } from "next-sanity";
+import { sanityClient } from "../sanity";
 
 type Props = {
   pageInfo: PageInfo;  
@@ -84,11 +86,17 @@ const Home = ({ pageInfo, skills, experience, socials, projects }: Props) => {
 export default Home
 
 export const getStaticProps: GetStaticProps<Props> = async () => {
-  const pageInfo: PageInfo= await fetchPageInfo()
+  // const pageInfo: PageInfo= await fetchPageInfo()
   const experience: Experience[] = await fetchExperience()
   const skills: SkillType[] = await fetchSkills()
   const projects: Project[] = await fetchProject()
   const socials: Social[] = await fetchSocial()
+
+  const pageInfoQuery = groq`
+*[_type=="pageInfo"][0]
+`
+
+const pageInfo = await sanityClient.fetch(pageInfoQuery)
 
   return {
     props: {

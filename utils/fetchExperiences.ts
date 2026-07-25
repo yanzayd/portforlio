@@ -1,12 +1,15 @@
-import { Experience } from '../typings'
+import { groq } from "next-sanity";
+import { sanityClient } from "../sanity";
+import { Experience } from "../typings";
 
-export const fetchExperience = async () => {
-    const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/getExperience`)
+const query = groq`
+*[_type == "experience"]{
+  ...,
+  technologies[]->
+} | order(dateStarted desc)
+`;
 
-    const data = await res.json()
-    const experiences: Experience[] = data.experiences
-    
-    // console.log('fetching', experiences)
-
-    return experiences
-}
+export const fetchExperience = async (): Promise<Experience[]> => {
+  const experiences = await sanityClient.fetch(query);
+  return experiences;
+};
